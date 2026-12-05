@@ -1,4 +1,4 @@
-import { defineConfig } from "vitest/config";
+import { defineConfig } from "vite-plus"
 
 export default defineConfig({
   test: {
@@ -9,4 +9,4 @@ export default defineConfig({
     environment: "node",
     include: ["src/__tests__/**/*.test.ts"]
   }
-});
+})

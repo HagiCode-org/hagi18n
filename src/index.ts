@@ -1,4 +1,4 @@
-import { packageName, packageVersion } from "./version.js";
+import { packageName, packageVersion } from "./version.js"
 
 export {
   DEFAULT_BASE_LOCALE,
@@ -20,9 +20,9 @@ export {
   type ResolvedHagi18nConfig,
   type ResolvedHagi18nDoctorConfig,
   type ResolveHagi18nConfigOptions
-} from "./config.js";
+} from "./config.js"
 
-export { normalizeLocaleName } from "./locale-name.js";
+export { normalizeLocaleName } from "./locale-name.js"
 
 export {
   auditHasIssues,
@@ -57,19 +57,14 @@ export {
   type MutationSummary,
   type MutationTotals,
   type YamlLocaleDocument
-} from "./locale-toolkit.js";
+} from "./locale-toolkit.js"
 
-export {
-  getPackageMetadata,
-  packageName,
-  packageVersion,
-  type PackageMetadata
-} from "./version.js";
+export { getPackageMetadata, packageName, packageVersion, type PackageMetadata } from "./version.js"
 
 export interface Hagi18nRuntimeInfo {
-  packageName: string;
-  version: string;
-  status: "foundation";
+  packageName: string
+  version: string
+  status: "foundation"
 }
 
 export function createRuntimeInfo(): Hagi18nRuntimeInfo {
@@ -77,5 +72,5 @@ export function createRuntimeInfo(): Hagi18nRuntimeInfo {
     packageName,
     version: packageVersion,
     status: "foundation"
-  };
+  }
 }

@@ -31,16 +31,16 @@
   "scripts": {
     "build": "node --max-old-space-size=4096 ./node_modules/typescript/bin/tsc -p tsconfig.json",
     "clean": "rm -rf dist .vitest-temp .tmp coverage",
-    "dev": "tsx src/cli.ts",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
+    "dev": "vpx src/cli.ts",
+    "format": "vp fmt .",
+    "format:check": "vp fmt --check .",
     "lint": "eslint .",
     "pack:check": "node scripts/verify-package.mjs",
     "publish:check-prereqs": "node scripts/verify-npm-publish-prereqs.mjs",
     "publish:prepare-dev-version": "node scripts/prepare-dev-version.mjs",
     "publish:verify-release": "node scripts/verify-release-version.mjs",
-    "test": "vitest run",
-    "test:watch": "vitest",
+    "test": "vp test run",
+    "test:watch": "vp test",
     "check:registry": "node scripts/check-registry-neutrality.mjs",
     "test:registry": "node --test scripts/check-registry-neutrality.node-test.mjs"
   },
@@ -76,11 +76,9 @@
     "@eslint/js": "^9.38.0",
     "@types/node": "^24.5.2",
     "eslint": "^9.38.0",
-    "prettier": "^3.6.2",
-    "tsx": "^4.20.6",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.46.2",
-    "vitest": "^5.0.5"
+    "vite-plus": "catalog:"
   },
   "packageManager": "pnpm@12.16.1"
 }

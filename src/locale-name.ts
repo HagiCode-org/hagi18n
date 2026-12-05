@@ -3,26 +3,26 @@ const LOCALE_ALIAS_MAP = new Map([
   ["zh-cn", "zh-CN"],
   ["en", "en-US"],
   ["en-us", "en-US"]
-]);
+])
 
 export function normalizeLocaleName(value: unknown): string | null {
   if (typeof value !== "string") {
-    return null;
+    return null
   }
 
-  const trimmed = value.trim();
+  const trimmed = value.trim()
   if (!trimmed) {
-    return null;
+    return null
   }
 
-  const aliasedLocale = LOCALE_ALIAS_MAP.get(trimmed.toLowerCase());
+  const aliasedLocale = LOCALE_ALIAS_MAP.get(trimmed.toLowerCase())
   if (aliasedLocale) {
-    return aliasedLocale;
+    return aliasedLocale
   }
 
   try {
-    return new Intl.Locale(trimmed).toString();
+    return new Intl.Locale(trimmed).toString()
   } catch {
-    return trimmed;
+    return trimmed
   }
 }
