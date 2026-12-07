@@ -201,6 +201,27 @@ Main exports include:
 - text formatters such as `formatAuditSummary`, `formatDoctorSummary`, and `formatMutationSummary`
 - package metadata helpers such as `getPackageMetadata` and `createRuntimeInfo`
 
+## Development
+
+```bash
+pnpm install
+pnpm test                  # Vitest suites in src/__tests__/
+pnpm run build             # compile src/ to dist/
+pnpm run lint
+pnpm run format:check
+pnpm run pack:check        # verify the npm tarball contents
+pnpm run check:registry    # fail on non-npmjs tarballs or mirror hosts
+```
+
+pnpm is pinned by the `packageManager` field in `package.json`.
+
+## Repository Layout
+
+- `src/`: CLI (`cli.ts`) and library source; tests in `src/__tests__/`
+- `scripts/`: npm publish helpers and the registry mirror check
+- `skills/hagi18n/`: AI skill documentation, shipped in the npm package
+- `dist/`: build output
+
 ## License
 
 MIT. See [LICENSE](./LICENSE).
