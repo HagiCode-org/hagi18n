@@ -118,7 +118,7 @@ export interface DoctorLocaleTreeSummary {
   hasIssues: boolean
 }
 
-export interface LocaleToolkitOptions extends ResolveHagi18nConfigOptions {}
+export type LocaleToolkitOptions = ResolveHagi18nConfigOptions
 
 export interface MutationLocaleToolkitOptions extends LocaleToolkitOptions {
   dryRun?: boolean
