@@ -138,6 +138,6 @@ export default defineConfig({
     singleQuote: false,
     trailingComma: "none",
     sortPackageJson: false,
-    ignorePatterns: ["**/*.md", "**/*.mdx", "**/*.json", "**/*.jsonc", "**/*.toml", "**/*.yaml", "**/*.yml", "**/*.html", "pnpm-lock.yaml", "eslint.config.js", "dist/**", "coverage/**"]
+    ignorePatterns: ["**/*.md", "**/*.mdx", "**/*.json", "**/*.jsonc", "**/*.toml", "**/*.yaml", "**/*.yml", "**/*.html", "pnpm-lock.yaml", "dist/**", "coverage/**"]
   }
 })
