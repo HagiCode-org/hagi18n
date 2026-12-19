@@ -1,2 +1,3 @@
 skillKits:
 - localization
+- hagicode-extend: { workflow: local-hub-source }
